@@ -1,0 +1,6 @@
+import{c as l}from"./comum-JUUKPvS1.js";import{t as r,a as g,j as i}from"./pt-BR-CsqHktlz.js";import{a as M}from"./parseISO-DQRJ1eR0.js";/**
+ * @license lucide-react v0.462.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const m=l("ChevronLeft",[["path",{d:"m15 18-6-6 6-6",key:"1wnfg3"}]]);function y(a,t){const e=r(a);if(isNaN(t))return g(a,NaN);if(!t)return e;const s=e.getDate(),n=g(a,e.getTime());n.setMonth(e.getMonth()+t+1,0);const o=n.getDate();return s>=o?n:(e.setFullYear(n.getFullYear(),n.getMonth(),s),e)}function w(a,t){const e=t*7;return M(a,e)}function S(a){const t=r(a);return t.setDate(1),t.setHours(0,0,0,0),t}function F(a,t){var c,f,u,d;const e=i(),s=(t==null?void 0:t.weekStartsOn)??((f=(c=t==null?void 0:t.locale)==null?void 0:c.options)==null?void 0:f.weekStartsOn)??e.weekStartsOn??((d=(u=e.locale)==null?void 0:u.options)==null?void 0:d.weekStartsOn)??0,n=r(a),o=n.getDay(),h=(o<s?-7:0)+6-(o-s);return n.setDate(n.getDate()+h),n.setHours(23,59,59,999),n}function _(a,t){const e=r(a),s=r(t);return e.getFullYear()===s.getFullYear()&&e.getMonth()===s.getMonth()}export{m as C,y as a,w as b,F as e,_ as i,S as s};
